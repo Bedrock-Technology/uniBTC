@@ -11,6 +11,15 @@ After all submodules are updated as required, you can build contracts with this 
 
 ### 2. Deployed Contracts
 
+uniBTC is currently supported on the following chains (secured by Chainlink CCIP):
+- Ethereum
+- BNB Chain
+- Arbitrum One
+- Base
+- OP Mainnet
+- Aptos
+- Berachain
+
 Please check [here](https://github.com/Bedrock-Technology/uniBTC/tree/main/deployments) for more information.
 
 ### 3. Error Codes from contracts
